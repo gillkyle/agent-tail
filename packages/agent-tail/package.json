@@ -21,23 +21,28 @@
     "exports": {
         ".": {
             "import": "./dist/index.mjs",
-            "types": "./dist/index.d.mts"
+            "types": "./dist/index.d.mts",
+            "default": "./dist/index.mjs"
         },
         "./vite": {
             "import": "./dist/vite.mjs",
-            "types": "./dist/vite.d.mts"
+            "types": "./dist/vite.d.mts",
+            "default": "./dist/vite.mjs"
         },
         "./next": {
             "import": "./dist/next.mjs",
-            "types": "./dist/next.d.mts"
+            "types": "./dist/next.d.mts",
+            "default": "./dist/next.mjs"
         },
         "./next/handler": {
             "import": "./dist/handler.mjs",
-            "types": "./dist/handler.d.mts"
+            "types": "./dist/handler.d.mts",
+            "default": "./dist/handler.mjs"
         },
         "./next/script": {
             "import": "./dist/script.mjs",
-            "types": "./dist/script.d.mts"
+            "types": "./dist/script.d.mts",
+            "default": "./dist/script.mjs"
         }
     },
     "main": "./dist/index.mjs",
